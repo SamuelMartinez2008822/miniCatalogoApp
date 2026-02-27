@@ -1,0 +1,55 @@
+h2 {
+	color: #6e90c4;
+}
+
+.containerCards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; 
+  gap: 20px;                  
+}
+
+.cards {
+  flex: 0 1 240px;
+  max-width: 300px;           
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  position: relative;
+}
+
+.cards h3 {
+  margin-bottom: 12px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.cards .price {
+  font-size: 27px;
+  font-weight: 700;
+  color: #5dd05f;
+  margin: 10px 0 20px 0;
+}
+
+.cards .delete {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: #ffffff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 6px;
+  cursor: pointer;
+}
+
+.empty {
+    text-align: center;
+    padding: 64px  16px;
+    color: gray;
+    font-size: 20px;
+  }

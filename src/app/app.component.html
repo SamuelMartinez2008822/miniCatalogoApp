@@ -1,0 +1,21 @@
+<div class="container">
+  <h1>Mini Catálogo</h1>
+
+  <div class="productForm">
+    <app-product-form (productCreated)="addProduct($event)"></app-product-form>
+  </div>
+
+  <div class="controls">
+    <div class="total">Total: ${{ total }}</div>
+    <div class="filter">
+      <label>Precio máximo:</label>
+      <input type="number" [(ngModel)]="maxPrice">
+    </div>
+    <button class="up" (click)="up()">Ascendente</button>
+    <button class="down" (click)="down()">Descendente</button>
+  </div>
+
+  <div>
+    <app-product-list [products]="productosFiltrados" (_deleteProduct)="deleteProduct($event)"></app-product-list>
+  </div>
+</div>

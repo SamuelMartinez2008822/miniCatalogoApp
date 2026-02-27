@@ -1,0 +1,79 @@
+:host {
+  	display: block;
+  	min-height: 100vh;
+  	background: #f3f4f6;
+  	font-family: 'Segoe UI', system-ui, sans-serif;
+  	color: #6b7280;
+}
+
+.container {
+  	max-width: 900px;
+  	margin: 0 auto;
+  	padding: 32px 16px;
+}
+
+
+h1 {
+  	text-align: center;
+  	color: #000000;
+  	margin-bottom: 32px;
+  	font-weight: 700;
+  	font-size: 32px;
+}
+
+
+.productForm {
+  	background: white;
+  	border-radius: 12px;
+  	box-shadow: 0 4px 6px -1px #0000001a, 0 2px 4px -1px #0000000f;
+  	padding: 40px;
+  	margin-bottom: 24px;
+}
+
+
+.controls {
+  	display: flex;
+  	flex-wrap: wrap;
+  	justify-content: space-between;
+  	gap: 16px;
+  	margin-bottom: 24px;
+  	align-items: center;
+
+  	.total {
+    	font-weight: 600;
+    	font-size: 20px;
+    	color: #000000;
+  	}
+
+  	.filter {
+    	display: flex;
+    	align-items: center;
+    	gap: 12px; 
+
+    	input {
+      		width: 120px;
+      		padding: 9px;
+      		border: 1px solid #d1d5db;
+      		border-radius: 8px;
+    	}
+	}
+
+  	.up {
+    	background: #5dd05f;
+    	border: 1px solid #6b7280;
+    	color: #1f2329;
+    	padding: 9px 17px;
+    	border-radius: 8px;
+    	cursor: pointer;
+    	transition: all 0.2s ease;
+  	}
+
+  	.down {
+      	background: #c55151;
+      	border: 1px solid #6b7280;
+    	color: #1f2329;
+    	padding: 0.6rem 1.2rem;
+    	border-radius: 8px;
+    	cursor: pointer;
+    }	
+}
